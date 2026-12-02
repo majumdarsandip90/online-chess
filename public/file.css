@@ -1,0 +1,39 @@
+body
+{
+align-content:center;
+display:flex;
+justify-content:center;
+}
+.chessboard
+{
+border:2px solid black;
+flex-wrap:wrap;
+display:flex;
+height:640px;
+width:640px;
+}
+.chessboard div
+{
+height:12.5%;
+width:12.5%;
+box-sizing:border-box;
+font-size:50px;
+text-align:center;
+text-shadow:2px 1px white;
+}
+.a
+{ 
+background-color:white;
+height:12.5%;
+width:12.5%;
+}
+.b
+{
+background-color:black;
+height:12.5%;
+width:12.5%;
+}
+.chessboard div {
+    cursor: pointer;
+    user-select: none;
+}
